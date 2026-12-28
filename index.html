@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>粉色高地 作品集</title><meta name="description" content="把想法很快做成能上手体验的产品。">
+<style>
+:root{--ink:#1d1a20;--sub:#675f6b;--pink:#c2356b;--line:#e4dde3}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:17px/1.7 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+main{max-width:1120px;margin:0 auto;padding:72px 28px 56px}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.15;margin:0;letter-spacing:.01em}.lead{font-size:20px;color:var(--sub);margin:14px 0 0;max-width:34em}
+article{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:44px;align-items:center;margin-top:72px}
+article.flip{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}article.flip .shot{order:2}
+.shot{display:block;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#f6f3f5}.shot img{display:block;width:100%}
+.shot.tall{height:440px;padding:28px 28px 0}.shot.tall img{width:min(100%,380px);margin:0 auto}
+h2{font-size:30px;line-height:1.25;margin:0 0 10px}p{margin:0 0 12px}.meta{color:var(--sub);font-size:15px}
+.go a{display:inline-block;margin:8px 20px 0 0;color:var(--pink);font-weight:600;text-underline-offset:4px}a:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+footer{margin-top:80px;padding-top:20px;border-top:1px solid var(--line);color:var(--sub);font-size:15px}footer a{color:inherit}
+@media(max-width:800px){main{padding:44px 20px}article,article.flip{grid-template-columns:minmax(0,1fr);gap:20px;margin-top:52px}article.flip .shot{order:0}.shot.tall{height:360px}}
+</style></head><body><main>
+<h1>粉色高地</h1><p class="lead">在杭州做产品，把想法很快做成能上手体验的东西。</p>
+<article><a class="shot" href="https://hongshan-jianghu.pages.dev/"><img src="img/hongshan.jpg" alt="鸿山江湖的村子画面：河道、稻田、白墙黑瓦的店铺和行人"></a>
+<div><h2>鸿山江湖</h2><p>经营一座江南村子的网页游戏。引水种稻，开店招人，一局约十分钟，手机直接玩。</p><p class="meta">无锡鸿山暖村 OPC 黑客松，2026 年 12 月。我负责游戏部分。</p>
+<p class="go"><a href="https://hongshan-jianghu.pages.dev/">现在就玩</a><a href="https://github.com/xianliqiu801/hongshan-jianghu">看代码</a></p></div></article>
+<article class="flip"><a class="shot tall" href="https://xianliqiu801.github.io/huanbiaoqian/"><img src="img/label.jpg" alt="按新国标排好的食品标签草稿"></a>
+<div><h2>换标签</h2><p>食品标签的新国标 2027 年 3 月实施。这个工具查出旧标签哪里要改，并排好一张新标签草稿。</p><p class="meta">开放引力 OPC 黑客松·盐城站，2026 年 12 月，个人项目。照片识别还没实测。</p>
+<p class="go"><a href="https://xianliqiu801.github.io/huanbiaoqian/">打开演示</a><a href="https://github.com/xianliqiu801/huanbiaoqian">看代码</a></p></div></article>
+<footer><a href="https://github.com/xianliqiu801">GitHub</a></footer>
+</main></body></html>
